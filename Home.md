@@ -23,6 +23,8 @@
 
 마크다운 내부링크와 차명링크를 테스트 한다. 비트버킷에서는 미디어위키 차명링크를 사용할 수 없으며, 차명의 경우 마크다운 형식의 상대주소 링크만 사용해야 한다.
 
+깃허브는 마크다운 상대주소의 서브 디렉토리를 파일 이름으로 전체 파일에서 찾는다. 
+
 * [[php markdown extra|php-markdown-extra]] 
 * [[php-markdown-extra|php markdown extra]]
 * [서브 디렉토리 문서](sub-dir/sub-directory)
@@ -31,6 +33,16 @@
 * [서브 디렉토리2 문서](wiki/sub-dir2/sub-directory)
 * [서브 디렉토리 문서](wiki/sub-dir/sub-directory)
 * [서브 디렉토리2 문서](wiki/sub-dir2/sub-directory)
+
+.md
+
+* [서브 디렉토리 문서](sub-dir/sub-directory.md)
+* [서브 디렉토리2 문서](sub-dir2/sub-directory.md)
+* [서브 디렉토리 문서](wiki/sub-dir/sub-directory.md)
+* [서브 디렉토리2 문서](wiki/sub-dir2/sub-directory.md)
+* [서브 디렉토리 문서](wiki/sub-dir/sub-directory.md)
+* [서브 디렉토리2 문서](wiki/sub-dir2/sub-directory.md)
+
 
 내부링크
 
