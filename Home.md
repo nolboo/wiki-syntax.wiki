@@ -19,30 +19,36 @@
 * [[서브 디렉토리2 문서|sub-dir2/sub-directory]]
 * [[sub-dir2/sub-directory]] 깃허브에서는 오른 쪽 파일 목록에 같은 이름의 두 개의 파일명이 나타나지만 첫번째 것만 볼 수 있고, 깃랩에서는 볼 수 있다.
 
+깃랩에서는 위의 모든 것을 잘 지원하니 미디어위키 링크에서 서브디렉토리를 지원한다.
+
 깃허브에서는 다른 서브 디렉토리에 기존의 것과 같은 파일이 있는 경우 `sub-dir2-sub-directory`와 같은 파일명의 편집 화면으로 다이렉트되어 다른 이름의 파일을 생성하도록 유도한다.
 
-마크다운 내부링크와 차명링크를 테스트 한다. 비트버킷에서는 미디어위키 차명링크를 사용할 수 없으며, 차명의 경우 마크다운 형식의 상대주소 링크만 사용해야 한다.
+마크다운 내부링크와 차명링크를 테스트 한다. 비트버킷에서는 `[[ | ]]` 형식의 미디어위키 차명링크를 사용할 수 없으며, 차명의 경우 마크다운 형식의 상대주소 링크만 사용해야 한다.
 
-깃허브는 마크다운 상대주소의 서브 디렉토리를 파일 이름으로 전체 파일에서 찾는다. 
+깃허브는 마크다운 상대주소의 서브 디렉토리를 파일 이름으로 간주하고 전체 파일에서 찾는다. `.md`를 붙인 경우 raw 파일로 인식하여 마크다운 소스를 그대로 보여준다. 깃헙의 경우 `wiki/` 경로를 붙여도 같은 파일로 인식한다. 깃랩에서도 raw 파일로 인식하나 위키 저장소가 `wikis`이고, `wiki/` 경로를 붙이는 것은 당연히 안되고, `wikis/` 경로를 붙여도 안된다.
+
+깃랩은 마크다운 상대주소의 서브 디렉토리를 지원한다.
 
 * [[php markdown extra|php-markdown-extra]] 
-* [[php-markdown-extra|php markdown extra]]
-* [서브 디렉토리 문서](sub-dir/sub-directory)
-* [서브 디렉토리2 문서](sub-dir2/sub-directory)
-* [서브 디렉토리 문서](wiki/sub-dir/sub-directory)
-* [서브 디렉토리2 문서](wiki/sub-dir2/sub-directory)
-* [서브 디렉토리 문서](wikis/sub-dir/sub-directory)
-* [서브 디렉토리2 문서](wikis/sub-dir2/sub-directory)
+* [[php-markdown-extra|php markdown extra]] 
+* [php markdown extra](php-markdown-extra) 마크다운 링크 테스트
+* [서브 디렉토리 문서](sub-dir/sub-directory) 깃헙x, 
+* [서브 디렉토리2 문서](sub-dir2/sub-directory) 깃헙x
+* [서브 디렉토리 문서](wiki/sub-dir/sub-directory) 깃헙x
+* [서브 디렉토리2 문서](wiki/sub-dir2/sub-directory) 깃헙x
+* [서브 디렉토리 문서](wikis/sub-dir/sub-directory) 깃헙x
+* [서브 디렉토리2 문서](wikis/sub-dir2/sub-directory) 깃헙x
 
 .md
 
-* [서브 디렉토리 문서](sub-dir/sub-directory.md) 깃헙에서 raw파일로 인식.
-* [서브 디렉토리2 문서](sub-dir2/sub-directory.md)
-* [서브 디렉토리 문서](wiki/sub-dir/sub-directory.md)
-* [서브 디렉토리2 문서](wiki/sub-dir2/sub-directory.md)
-* [서브 디렉토리 문서](wikis/sub-dir/sub-directory.md)
-* [서브 디렉토리2 문서](wikis/sub-dir2/sub-directory.md)
+* [서브 디렉토리 문서](sub-dir/sub-directory.md) 깃헙, 깃랩에서 raw파일로 인식.
+* [서브 디렉토리2 문서](sub-dir2/sub-directory.md) 깃헙, 깃랩에서 raw파일
+* [서브 디렉토리 문서](wiki/sub-dir/sub-directory.md) 깃헙에서 raw파일, 깃랩x, 비트x
+* [서브 디렉토리2 문서](wiki/sub-dir2/sub-directory.md) 깃헙에서 raw파일, 깃랩x, 비트x
+* [서브 디렉토리 문서](wikis/sub-dir/sub-directory.md) 깃헙x, 깃랩x, 비트x
+* [서브 디렉토리2 문서](wikis/sub-dir2/sub-directory.md) 깃헙x, 깃랩x, 비트x
 
+깃헙은 깨진 링크를 빨간색으로 표시해준다.
 
 내부링크
 
