@@ -29,7 +29,8 @@
 * [서브 디렉토리2 문서](sub-dir2/sub-directory)
 * [서브 디렉토리 문서](wiki/sub-dir/sub-directory)
 * [서브 디렉토리2 문서](wiki/sub-dir2/sub-directory)
-
+* [서브 디렉토리 문서](wiki/sub-dir/sub-directory)
+* [서브 디렉토리2 문서](wiki/sub-dir2/sub-directory)
 
 내부링크
 
