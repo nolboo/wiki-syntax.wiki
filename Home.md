@@ -31,17 +31,17 @@
 * [서브 디렉토리2 문서](sub-dir2/sub-directory)
 * [서브 디렉토리 문서](wiki/sub-dir/sub-directory)
 * [서브 디렉토리2 문서](wiki/sub-dir2/sub-directory)
-* [서브 디렉토리 문서](wiki/sub-dir/sub-directory)
-* [서브 디렉토리2 문서](wiki/sub-dir2/sub-directory)
+* [서브 디렉토리 문서](wikis/sub-dir/sub-directory)
+* [서브 디렉토리2 문서](wikis/sub-dir2/sub-directory)
 
 .md
 
-* [서브 디렉토리 문서](sub-dir/sub-directory.md)
+* [서브 디렉토리 문서](sub-dir/sub-directory.md) 깃헙에서 raw파일로 인식.
 * [서브 디렉토리2 문서](sub-dir2/sub-directory.md)
 * [서브 디렉토리 문서](wiki/sub-dir/sub-directory.md)
 * [서브 디렉토리2 문서](wiki/sub-dir2/sub-directory.md)
-* [서브 디렉토리 문서](wiki/sub-dir/sub-directory.md)
-* [서브 디렉토리2 문서](wiki/sub-dir2/sub-directory.md)
+* [서브 디렉토리 문서](wikis/sub-dir/sub-directory.md)
+* [서브 디렉토리2 문서](wikis/sub-dir2/sub-directory.md)
 
 
 내부링크
