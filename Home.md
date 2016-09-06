@@ -2,7 +2,7 @@
 
 각 서비스의 wiki-syntax 저장소의 위키에 동시에 올려서 마크다운 문법의 동작 유무를 테스트하기 위해 만든 문서.
 
-* 1. [[john-gruber-markdown]], 2. [[john-gruber-markdown.md]], 3. [john-gruber-markdown](john-gruber-markdown.md)
+* 1. [[john-gruber-markdown]], 2. [[github-flavored-markdown.md]], 3. [john-gruber-markdown](john-gruber-markdown.md)
 * [[github-flavored-markdown]]
 * [[php-markdown-extra]]
 
