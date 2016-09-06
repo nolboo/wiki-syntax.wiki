@@ -18,7 +18,21 @@
 * [[서브 디렉토리2 문서|sub-dir2/sub-directory]]
 * [[sub-dir2/sub-directory]] 깃허브에서는 오른 쪽 파일 목록에 같은 이름의 두 개의 파일명이 나타나지만 첫번째 것만 볼 수 있고, 깃랩에서는 볼 수 있다.
 
+깃허브에서는 다른 서브 디렉토리에 기존의 것과 같은 파일이 있는 경우 `sub-dir2-sub-directory`와 같은 파일명의 편집 화면으로 다이렉트되어 다른 이름의 파일을 생성하도록 유도한다.
 
+비트버킷에서 위의 어느 것도 먹지 않는다. 
+
+* [[서브 디렉토리 문서 | sub-dir/sub-directory]]
+* [[sub-dir/sub-directory]]
+* [[서브 디렉토리2 문서 | sub-dir2/sub-directory]]
+* [[sub-dir2 / sub-directory]] 깃허브에서는 오른 쪽 파일 목록에 같은 이름의 두 개의 파일명이 나타나지만 첫번째 것만 볼 수 있고, 깃랩에서는 볼 수 있다.
+
+마크다운 내부링크와 차명링크를 테스트 한다.
+
+* [[php markdown extra|php-markdown-extra]]
+* [[php-markdown-extra|php markdown extra]]
+* [서브 디렉토리 문서](sub-dir/sub-directory)
+* [서브 디렉토리2 문서](sub-dir2/sub-directory)
 
 ## 블럭인용
 
