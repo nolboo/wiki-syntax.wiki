@@ -13,8 +13,10 @@
 
 `[[]]` 형식의 내부 링크를 전부 지원하므로, 일단 유력!
 
-* [[sub-dir/sub-directory | 서브 디렉토리 문서]]
-* [[sub-dir/sub-directory|서브 디렉토리 문서]]
+* [[서브 디렉토리 문서|sub-dir/sub-directory]]
+* [[sub-dir/sub-directory]]
+* [[서브 디렉토리2 문서|sub-dir/sub-directory]]
+* [[sub-dir2/sub-directory]]
 
 
 
