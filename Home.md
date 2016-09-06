@@ -6,6 +6,7 @@
 * [[github-flavored-markdown]]
 * [[php-markdown-extra]]
 
+## 미디어위키 링크
 
 - 깃허브에선 `[[.md]]` 확장자는 깨진 이미지 링크로 처리되고, `[[wiki.png]]`로 [[wiki.png]] 이미지를 보여줄 수 있다. 수직 정렬이 어긋난다.
 - 비트버킷은 `[[.md]]`가 그냥 일반문자로 처리된다. 당연히 `[[wiki.png]]`도 먹지않아 이미지도 보여줄 수 없다.
@@ -20,19 +21,17 @@
 
 깃허브에서는 다른 서브 디렉토리에 기존의 것과 같은 파일이 있는 경우 `sub-dir2-sub-directory`와 같은 파일명의 편집 화면으로 다이렉트되어 다른 이름의 파일을 생성하도록 유도한다.
 
-비트버킷에서 위의 어느 것도 먹지 않는다. 
+마크다운 내부링크와 차명링크를 테스트 한다. 비트버킷에서는 미디어위키 차명링크를 사용할 수 없으며, 차명의 경우 마크다운 형식의 상대주소 링크만 사용해야 한다.
 
-* [[서브 디렉토리 문서 | sub-dir/sub-directory]]
-* [[sub-dir/sub-directory]]
-* [[서브 디렉토리2 문서 | sub-dir2/sub-directory]]
-* [[sub-dir2 / sub-directory]] 깃허브에서는 오른 쪽 파일 목록에 같은 이름의 두 개의 파일명이 나타나지만 첫번째 것만 볼 수 있고, 깃랩에서는 볼 수 있다.
-
-마크다운 내부링크와 차명링크를 테스트 한다.
-
-* [[php markdown extra|php-markdown-extra]]
+* [[php markdown extra|php-markdown-extra]] 
 * [[php-markdown-extra|php markdown extra]]
 * [서브 디렉토리 문서](sub-dir/sub-directory)
 * [서브 디렉토리2 문서](sub-dir2/sub-directory)
+* [서브 디렉토리 문서](wikis/sub-dir/sub-directory)
+* [서브 디렉토리2 문서](wikis/sub-dir2/sub-directory)
+
+
+내부링크
 
 ## 블럭인용
 
