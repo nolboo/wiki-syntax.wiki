@@ -15,8 +15,8 @@
 
 * [[서브 디렉토리 문서|sub-dir/sub-directory]]
 * [[sub-dir/sub-directory]]
-* [[서브 디렉토리2 문서|sub-dir/sub-directory]]
-* [[sub-dir2/sub-directory]]
+* [[서브 디렉토리2 문서|sub-dir2/sub-directory]]
+* [[sub-dir2/sub-directory]] 깃허브에서는 오른 쪽 파일 목록에 같은 이름의 두 개의 파일명이 나타나지만 첫번째 것만 볼 수 있고, 깃랩에서는 볼 수 있다.
 
 
 
