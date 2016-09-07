@@ -1,6 +1,6 @@
-# Makrdown Wiki Syntax test of GitHub wiki vs Gitlab vs Bitbucket
+# Wiki Syntax test of GitHub vs Gitlab vs Bitbucket
 
-각 서비스의 wiki-syntax 저장소의 위키에 동시에 올려서 마크다운 문법의 동작 유무를 테스트하기 위해 만든 문서.
+각 서비스의 wiki-syntax 저장소의 위키에 동시에 올려서 마크다운 문법의 동작 유무를 테스트하기 위해 만든 문서이며, 마크다운 문법을 중심으로 비교한다.
 
 * 1. [[john-gruber-markdown]], 2. [[github-flavored-markdown.md]], 3. [john-gruber-markdown](john-gruber-markdown.md) 한글
 * [[github-flavored-markdown]] 한글
@@ -13,16 +13,20 @@
 - 비트버킷은 `[[.md]]`가 그냥 일반문자로 처리된다. 당연히 `[[wiki.png]]`도 먹지않아 이미지도 보여줄 수 없다.
 - 깃랩은 `[[.md]]`는 아예 제거되어 생략된다. `[[]]` 인라인 코드에서 이중대괄호를 쓰면 확장자를 없애버리고, 인라인코드도 먹지않고 그 뒤의 문자를 다 나타내지 못하는 버그가 있다. 없어진 문자 중간에 이중대괄호로 둘러싼 그림은 보여준다. 이게 뭐야?
 
+[[Home#블럭인용]] 과 같이 앵커 기능
+
 ### img 서브 디렉토리
 
-* [[img/markdown_logo.png]]
+* [[img/markdown_logo.png]] 비트x
+
+- [ ] 깃헙은 이미지만 서브디렉토리 미디어위키 링크를 지원하는 건가?
 
 `[[]]` 형식의 내부 링크를 전부 지원하므로, 일단 유력!
 
 * [[서브 디렉토리 문서|sub-dir/sub-directory]]
 * [[sub-dir/sub-directory]]
 * [[서브 디렉토리2 문서|sub-dir2/sub-directory]]
-* [[sub-dir2/sub-directory]] 
+* [[sub-dir2/sub-directory]]
 
 위의 것들은 깃헙에서 아예 깨진 링크로 나오고 빨간색으로 표시된다. 단, 오른쪽 Pages 목록에 같은 이름의 두 개의 파일명이 나타나지만 첫번째 것만 볼 수 있다. 같은 파일이 있는 경우 `sub-dir2-sub-directory`와 같은 파일명의 편집 화면으로 다이렉트되어 다른 이름의 파일을 생성하도록 유도한다.
 
