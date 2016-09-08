@@ -3,10 +3,10 @@
 
 
 - [](#)
-- [[GitHub Help][1]](#github-help1)
-          - [[Wiki][9] / Editing wiki pages via the online interface](#wiki9--editing-wiki-pages-via-the-online-interface)
-  - [Editing wiki pages via the online interface](#editing-wiki-pages-via-the-online-interface)
-    - [Article versions](#article-versions)
+- [[GitHub Help][1]](#github-help-1)
+                    - [[Wiki][9] / Editing wiki pages via the online interface](#wiki-9-editing-wiki-pages-via-the-online-interface)
+    - [Editing wiki pages via the online interface](#editing-wiki-pages-via-the-online-interface)
+        - [Article versions](#article-versions)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

@@ -3,7 +3,7 @@
 
 
 - [Changing access permissions for wikis](#changing-access-permissions-for-wikis)
-    - [Further reading](#further-reading)
+        - [Further reading](#further-reading)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

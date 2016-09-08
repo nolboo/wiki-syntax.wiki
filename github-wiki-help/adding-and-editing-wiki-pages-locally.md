@@ -3,9 +3,9 @@
 
 
 - [Adding and editing wiki pages locally](#adding-and-editing-wiki-pages-locally)
-    - [Cloning wikis locally to your computer](#cloning-wikis-locally-to-your-computer)
-      - [Naming wiki files](#naming-wiki-files)
-    - [Creating footers and sidebars locally](#creating-footers-and-sidebars-locally)
+        - [Cloning wikis locally to your computer](#cloning-wikis-locally-to-your-computer)
+            - [Naming wiki files](#naming-wiki-files)
+        - [Creating footers and sidebars locally](#creating-footers-and-sidebars-locally)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

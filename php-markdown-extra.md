@@ -3,17 +3,17 @@
 
 
 - [PHP Markdown Extra](#php-markdown-extra)
-  - [Inline HTML](#inline-html)
-  - [Markdown Inside HTML Blocks](#markdown-inside-html-blocks)
-  - [Special Attributes](#special-attributes)
-  - [Fenced Code Blocks](#fenced-code-blocks)
-  - [Tables](#tables)
-  - [Definition Lists](#definition-lists)
+    - [Inline HTML](#inline-html)
+    - [Markdown Inside HTML Blocks](#markdown-inside-html-blocks)
+    - [Special Attributes](#special-attributes)
+    - [Fenced Code Blocks](#fenced-code-blocks)
+    - [Tables](#tables)
+    - [Definition Lists](#definition-lists)
 - [Footnotes](#footnotes)
-    - [OUTPUT](#output)
-  - [Abbreviations](#abbreviations)
-  - [Emphasis](#emphasis)
-  - [Backslash Escapes](#backslash-escapes)
+        - [OUTPUT](#output)
+    - [Abbreviations](#abbreviations)
+    - [Emphasis](#emphasis)
+    - [Backslash Escapes](#backslash-escapes)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

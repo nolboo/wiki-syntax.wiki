@@ -2,8 +2,8 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [Adding images to wikis - User Documentation](#adding-images-to-wikis---user-documentation)
-    - [Linking to images in a repository](#linking-to-images-in-a-repository)
+- [Adding images to wikis - User Documentation](#adding-images-to-wikis-user-documentation)
+        - [Linking to images in a repository](#linking-to-images-in-a-repository)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

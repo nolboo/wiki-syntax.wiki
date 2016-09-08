@@ -3,10 +3,10 @@
 
 
 - [Wiki Syntax test of GitHub vs Gitlab vs Bitbucket](#wiki-syntax-test-of-github-vs-gitlab-vs-bitbucket)
-  - [미디어위키 링크](#%EB%AF%B8%EB%94%94%EC%96%B4%EC%9C%84%ED%82%A4-%EB%A7%81%ED%81%AC)
-  - [img 서브 디렉토리](#img-%EC%84%9C%EB%B8%8C-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC)
-  - [마크다운 상대주소 링크](#%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4-%EC%83%81%EB%8C%80%EC%A3%BC%EC%86%8C-%EB%A7%81%ED%81%AC)
-  - [블럭인용](#%EB%B8%94%EB%9F%AD%EC%9D%B8%EC%9A%A9)
+    - [미디어위키 링크](#)
+    - [img 서브 디렉토리](#img)
+    - [마크다운 상대주소 링크](#)
+    - [블럭인용](#)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

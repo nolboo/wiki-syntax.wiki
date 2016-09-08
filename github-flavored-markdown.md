@@ -3,19 +3,19 @@
 
 
 - [GitHub Flavored Markdown](#github-flavored-markdown)
-  - [Newlines](#newlines)
-  - [Multiple underscores in words](#multiple-underscores-in-words)
-  - [URL autolinking](#url-autolinking)
-  - [Strikethrough](#strikethrough)
-  - [Fenced code blocks](#fenced-code-blocks)
-  - [Syntax highlighting](#syntax-highlighting)
-  - [Task Lists](#task-lists)
-  - [Quick quoting](#quick-quoting)
-  - [Name and Team @mentions autocomplete](#name-and-team-mentions-autocomplete)
-  - [Emoji autocomplete](#emoji-autocomplete)
-  - [Issue autocompletion](#issue-autocompletion)
-  - [Zen Mode (fullscreen) writing](#zen-mode-fullscreen-writing)
-  - [References](#references)
+    - [Newlines](#newlines)
+    - [Multiple underscores in words](#multiple-underscores-in-words)
+    - [URL autolinking](#url-autolinking)
+    - [Strikethrough](#strikethrough)
+    - [Fenced code blocks](#fenced-code-blocks)
+    - [Syntax highlighting](#syntax-highlighting)
+    - [Task Lists](#task-lists)
+    - [Quick quoting](#quick-quoting)
+    - [Name and Team @mentions autocomplete](#name-and-team-mentions-autocomplete)
+    - [Emoji autocomplete](#emoji-autocomplete)
+    - [Issue autocompletion](#issue-autocompletion)
+    - [Zen Mode (fullscreen) writing](#zen-mode-fullscreen-writing)
+    - [References](#references)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
