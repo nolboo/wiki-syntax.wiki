@@ -6,7 +6,7 @@
 * [[github-flavored-markdown]] 한글
 * [[gitlab-flavored-markdown]] English
 * [[php-markdown-extra]] 한글
-* [[gitHub-help-wiki-category]] from [GitHub Help Wiki Category](https://help.github.com/categories/wiki/)
+* [[github-help-wiki-category]] from [GitHub Help Wiki Category](https://help.github.com/categories/wiki/)
 
 ## 미디어위키 링크
 
