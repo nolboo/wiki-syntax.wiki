@@ -8,7 +8,9 @@
 * [[php-markdown-extra]] 한글
 * [[github-help-wiki-category]] from [GitHub Help Wiki Category](https://help.github.com/categories/wiki/)
 
-비트버킷은 파일 이름이 case-sensitive하다. 그래서 소문자로 고쳐서 푸시했더니 같은 스펠링 그러나 대소문자만 변경한 파일을 새로 업데이트할 수 없다.
+비트버킷은 파일 이름이 case-sensitive하다. 대문자가 하나 들어간 파일명을 소문자로 고쳐서 푸시했는데 새로 업데이트할 수 없다. 서버에서 소문자 파일을 새로운 내용으로 만들어도 파일명을 바꿀 수 없었다. 저장소를 통째로 지우고 새로 시작해야 한다.
+
+저장소가 비공개라고 하더라도 공개 위키를 만들 수 있으며, 일반 편집이 가능하도록 할 수 있다.
 
 - [ ] 디렉토리와 같은 파일 이름이 있는 경우
 
