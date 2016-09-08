@@ -8,7 +8,9 @@
 * [[php-markdown-extra]] 한글
 * [[github-help-wiki-category]] from [GitHub Help Wiki Category](https://help.github.com/categories/wiki/)
 
-비트버킷은 파일 이름이 case-sensitive하다.
+비트버킷은 파일 이름이 case-sensitive하다. 그래서 소문자로 고쳐서 푸시했더니 같은 스펠링 그러나 대소문자만 변경한 파일을 새로 업데이트할 수 없다.
+
+- [ ] 디렉토리와 같은 파일 이름이 있는 경우
 
 ## 미디어위키 링크
 
