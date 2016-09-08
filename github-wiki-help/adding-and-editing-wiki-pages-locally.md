@@ -2,10 +2,10 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [Adding and editing wiki pages locally](#markdown-header-adding-and-editing-wiki-pages-locally)
-        - [Cloning wikis locally to your computer](#markdown-header-cloning-wikis-locally-to-your-computer)
-            - [Naming wiki files](#markdown-header-naming-wiki-files)
-        - [Creating footers and sidebars locally](#markdown-header-creating-footers-and-sidebars-locally)
+- [Adding and editing wiki pages locally](#adding-and-editing-wiki-pages-locally)
+    - [Cloning wikis locally to your computer](#cloning-wikis-locally-to-your-computer)
+      - [Naming wiki files](#naming-wiki-files)
+    - [Creating footers and sidebars locally](#creating-footers-and-sidebars-locally)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

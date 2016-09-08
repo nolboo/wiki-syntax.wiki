@@ -2,20 +2,20 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [GitHub Flavored Markdown](#markdown-header-github-flavored-markdown)
-    - [Newlines](#markdown-header-newlines)
-    - [Multiple underscores in words](#markdown-header-multiple-underscores-in-words)
-    - [URL autolinking](#markdown-header-url-autolinking)
-    - [Strikethrough](#markdown-header-strikethrough)
-    - [Fenced code blocks](#markdown-header-fenced-code-blocks)
-    - [Syntax highlighting](#markdown-header-syntax-highlighting)
-    - [Task Lists](#markdown-header-task-lists)
-    - [Quick quoting](#markdown-header-quick-quoting)
-    - [Name and Team @mentions autocomplete](#markdown-header-name-and-team-mentions-autocomplete)
-    - [Emoji autocomplete](#markdown-header-emoji-autocomplete)
-    - [Issue autocompletion](#markdown-header-issue-autocompletion)
-    - [Zen Mode (fullscreen) writing](#markdown-header-zen-mode-fullscreen-writing)
-    - [References](#markdown-header-references)
+- [GitHub Flavored Markdown](#github-flavored-markdown)
+  - [Newlines](#newlines)
+  - [Multiple underscores in words](#multiple-underscores-in-words)
+  - [URL autolinking](#url-autolinking)
+  - [Strikethrough](#strikethrough)
+  - [Fenced code blocks](#fenced-code-blocks)
+  - [Syntax highlighting](#syntax-highlighting)
+  - [Task Lists](#task-lists)
+  - [Quick quoting](#quick-quoting)
+  - [Name and Team @mentions autocomplete](#name-and-team-mentions-autocomplete)
+  - [Emoji autocomplete](#emoji-autocomplete)
+  - [Issue autocompletion](#issue-autocompletion)
+  - [Zen Mode (fullscreen) writing](#zen-mode-fullscreen-writing)
+  - [References](#references)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
