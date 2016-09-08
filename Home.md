@@ -6,20 +6,21 @@
 * [[github-flavored-markdown]] 한글
 * [[gitlab-flavored-markdown]] English
 * [[php-markdown-extra]] 한글
+* [[gitHub-help-wiki-category]] from [GitHub Help Wiki Category](https://help.github.com/categories/wiki/)
 
 ## 미디어위키 링크
 
-- 깃허브에선 `[[.md]]` 확장자는 깨진 이미지 링크로 처리되고, `[[wiki.png]]`로 [[wiki.png]] 이미지를 보여줄 수 있다. 수직 정렬이 어긋난다.
+- 깃허브에선 `[[.md]]` 확장자는 깨진 이미지 링크로 처리되고, `[[wiki.png]]`로 [[wiki.png]] 이미지를 보여줄 수 있다. 수직 정렬이 어긋난다. [Adding links to wikis](https://help.github.com/articles/adding-links-to-wikis/)
 - 비트버킷은 `[[.md]]`가 그냥 일반문자로 처리된다. 당연히 `[[wiki.png]]`도 먹지않아 이미지도 보여줄 수 없다.
 - 깃랩은 `[[.md]]`는 아예 제거되어 생략된다. `[[]]` 인라인 코드에서 이중대괄호를 쓰면 확장자를 없애버리고, 인라인코드도 먹지않고 그 뒤의 문자를 다 나타내지 못하는 버그가 있다. 없어진 문자 중간에 이중대괄호로 둘러싼 그림은 보여준다. 이게 뭐야?
 
-[[Home#블럭인용]] 과 같이 앵커 기능
+[[Home#블럭인용]] 과 같이 앵커 기능은 비트버킷 x
 
 ### img 서브 디렉토리
 
 * [[img/markdown_logo.png]] 비트x
 
-- [ ] 깃헙은 이미지만 서브디렉토리 미디어위키 링크를 지원하는 건가?
+- 깃헙은 이미지만 서브디렉토리 미디어위키 링크를 지원하는 건가? [Adding images to wikis](https://help.github.com/articles/adding-images-to-wikis/)
 
 `[[]]` 형식의 내부 링크를 전부 지원하므로, 일단 유력!
 
