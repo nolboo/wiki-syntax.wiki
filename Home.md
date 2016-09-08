@@ -8,6 +8,8 @@
 * [[php-markdown-extra]] 한글
 * [[github-help-wiki-category]] from [GitHub Help Wiki Category](https://help.github.com/categories/wiki/)
 
+비트버킷은 파일 이름이 case-sensitive하다.
+
 ## 미디어위키 링크
 
 - 깃허브에선 `[[.md]]` 확장자는 깨진 이미지 링크로 처리되고, `[[wiki.png]]`로 [[wiki.png]] 이미지를 보여줄 수 있다. 수직 정렬이 어긋난다. [Adding links to wikis](https://help.github.com/articles/adding-links-to-wikis/)
