@@ -2,9 +2,9 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [Supported MediaWiki formats - User Documentation](#supported-mediawiki-formats-user-documentation)
-        - [Supported MediaWiki syntaxes](#supported-mediawiki-syntaxes)
-        - [Unsupported MediaWiki syntaxes](#unsupported-mediawiki-syntaxes)
+- [Supported MediaWiki formats - User Documentation](#markdown-header-supported-mediawiki-formats-user-documentation)
+        - [Supported MediaWiki syntaxes](#markdown-header-supported-mediawiki-syntaxes)
+        - [Unsupported MediaWiki syntaxes](#markdown-header-unsupported-mediawiki-syntaxes)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

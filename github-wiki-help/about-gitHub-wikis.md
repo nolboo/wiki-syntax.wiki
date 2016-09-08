@@ -2,8 +2,8 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [About GitHub Wikis - User Documentation](#about-github-wikis-user-documentation)
-        - [Further reading](#further-reading)
+- [About GitHub Wikis - User Documentation](#markdown-header-about-github-wikis-user-documentation)
+        - [Further reading](#markdown-header-further-reading)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

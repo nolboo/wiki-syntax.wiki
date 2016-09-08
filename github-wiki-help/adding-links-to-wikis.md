@@ -2,10 +2,10 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [Adding links to wikis - User Documentation](#adding-links-to-wikis-user-documentation)
-        - [Using regular markup syntax to make links](#using-regular-markup-syntax-to-make-links)
-        - [Using a wiki markup syntax to make links](#using-a-wiki-markup-syntax-to-make-links)
-        - [Further reading](#further-reading)
+- [Adding links to wikis - User Documentation](#markdown-header-adding-links-to-wikis-user-documentation)
+        - [Using regular markup syntax to make links](#markdown-header-using-regular-markup-syntax-to-make-links)
+        - [Using a wiki markup syntax to make links](#markdown-header-using-a-wiki-markup-syntax-to-make-links)
+        - [Further reading](#markdown-header-further-reading)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

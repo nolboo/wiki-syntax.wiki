@@ -2,8 +2,8 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [Disabling wikis - User Documentation](#disabling-wikis-user-documentation)
-        - [Further reading](#further-reading)
+- [Disabling wikis - User Documentation](#markdown-header-disabling-wikis-user-documentation)
+        - [Further reading](#markdown-header-further-reading)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

@@ -2,18 +2,18 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [PHP Markdown Extra](#php-markdown-extra)
-    - [Inline HTML](#inline-html)
-    - [Markdown Inside HTML Blocks](#markdown-inside-html-blocks)
-    - [Special Attributes](#special-attributes)
-    - [Fenced Code Blocks](#fenced-code-blocks)
-    - [Tables](#tables)
-    - [Definition Lists](#definition-lists)
-- [Footnotes](#footnotes)
-        - [OUTPUT](#output)
-    - [Abbreviations](#abbreviations)
-    - [Emphasis](#emphasis)
-    - [Backslash Escapes](#backslash-escapes)
+- [PHP Markdown Extra](#markdown-header-php-markdown-extra)
+    - [Inline HTML](#markdown-header-inline-html)
+    - [Markdown Inside HTML Blocks](#markdown-header-markdown-inside-html-blocks)
+    - [Special Attributes](#markdown-header-special-attributes)
+    - [Fenced Code Blocks](#markdown-header-fenced-code-blocks)
+    - [Tables](#markdown-header-tables)
+    - [Definition Lists](#markdown-header-definition-lists)
+- [Footnotes](#markdown-header-footnotes)
+        - [OUTPUT](#markdown-header-output)
+    - [Abbreviations](#markdown-header-abbreviations)
+    - [Emphasis](#markdown-header-emphasis)
+    - [Backslash Escapes](#markdown-header-backslash-escapes)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

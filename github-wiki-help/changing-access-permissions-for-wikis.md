@@ -2,8 +2,8 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [Changing access permissions for wikis](#changing-access-permissions-for-wikis)
-        - [Further reading](#further-reading)
+- [Changing access permissions for wikis](#markdown-header-changing-access-permissions-for-wikis)
+        - [Further reading](#markdown-header-further-reading)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
