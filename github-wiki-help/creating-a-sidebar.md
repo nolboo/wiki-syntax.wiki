@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [Creating a sidebar - User Documentation](#markdown-header-creating-a-sidebar-user-documentation)
+- [Creating a sidebar - User Documentation](#creating-a-sidebar---user-documentation)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

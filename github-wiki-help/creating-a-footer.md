@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [Creating a footer - User Documentation](#markdown-header-creating-a-footer-user-documentation)
+- [Creating a footer - User Documentation](#creating-a-footer---user-documentation)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

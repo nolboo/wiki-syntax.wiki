@@ -2,11 +2,11 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [](#markdown-header-)
-- [[GitHub Help][1]](#markdown-header-github-help1)
-                    - [[Wiki][9] / Editing wiki pages via the online interface](#markdown-header-wiki9-editing-wiki-pages-via-the-online-interface)
-    - [Editing wiki pages via the online interface](#markdown-header-editing-wiki-pages-via-the-online-interface)
-        - [Article versions](#markdown-header-article-versions)
+- [](#)
+- [[GitHub Help][1]](#github-help1)
+          - [[Wiki][9] / Editing wiki pages via the online interface](#wiki9--editing-wiki-pages-via-the-online-interface)
+  - [Editing wiki pages via the online interface](#editing-wiki-pages-via-the-online-interface)
+    - [Article versions](#article-versions)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
