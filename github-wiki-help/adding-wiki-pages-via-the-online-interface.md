@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Adding wiki pages via the online interface](#markdown-header-adding-wiki-pages-via-the-online-interface)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 [Source](https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/ "Permalink to Adding wiki pages via the online interface")
 

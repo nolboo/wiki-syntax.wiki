@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [](#markdown-header-)
+- [[GitHub Help][1]](#markdown-header-github-help1)
+                    - [[Wiki][9] / Editing wiki pages via the online interface](#markdown-header-wiki9-editing-wiki-pages-via-the-online-interface)
+    - [Editing wiki pages via the online interface](#markdown-header-editing-wiki-pages-via-the-online-interface)
+        - [Article versions](#markdown-header-article-versions)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 [Source](https://help.github.com/articles/editing-wiki-pages-via-the-online-interface/ "Permalink to 
   

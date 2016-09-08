@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Viewing a wiki's history of changes](#markdown-header-viewing-a-wikis-history-of-changes)
+        - [Viewing previous content](#markdown-header-viewing-previous-content)
+        - [Comparing two revisions](#markdown-header-comparing-two-revisions)
+        - [Reverting previous changes](#markdown-header-reverting-previous-changes)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 [Source](https://help.github.com/articles/viewing-a-wiki-s-history-of-changes/ "Permalink to Viewing a wiki's history of changes")
 

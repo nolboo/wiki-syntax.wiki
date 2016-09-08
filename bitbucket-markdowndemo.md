@@ -1,3 +1,39 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Bitbucket Supported Markdown for READMEs, comments, and Wiki](#markdown-header-bitbucket-supported-markdown-for-readmes-comments-and-wiki)
+- [Bitbucket does NOT support](#markdown-header-bitbucket-does-not-support)
+- [Span Elements](#markdown-header-span-elements)
+    - [Emphasis](#markdown-header-emphasis)
+    - [Strikethrough](#markdown-header-strikethrough)
+    - [Preformatted code](#markdown-header-preformatted-code)
+    - [Links](#markdown-header-links)
+    - [Images](#markdown-header-images)
+- [Block Elements](#markdown-header-block-elements)
+    - [Headings](#markdown-header-headings)
+- [Heading 1 markup  `# Heading 1`](#markdown-header-heading-1-markup-heading-1)
+- [](#markdown-header-)
+    - [Heading 2 markup  `## Heading 2`](#markdown-header-heading-2-markup-heading-2)
+    - [](#markdown-header-_1)
+        - [Heading 3 markup   `### Heading 3`](#markdown-header-heading-3-markup-heading-3)
+        - [](#markdown-header-_2)
+            - [Heading 4 markup  `#### Heading 4`](#markdown-header-heading-4-markup-heading-4)
+            - [](#markdown-header-_3)
+                - [Heading 5 markup  `##### Heading 5`](#markdown-header-heading-5-markup-heading-5)
+                - [](#markdown-header-_4)
+                    - [Heading 6 markup  `###### Heading 6`](#markdown-header-heading-6-markup-heading-6)
+                    - [](#markdown-header-_5)
+- [Level 1 markup use an equal sign = (equal sign)](#markdown-header-level-1-markup-use-an-equal-sign-equal-sign)
+    - [Level 2 markup uses - (dashes)](#markdown-header-level-2-markup-uses-dashes)
+    - [PARAGRAPHS and BLOCKQUOTES](#markdown-header-paragraphs-and-blockquotes)
+    - [Lists](#markdown-header-lists)
+    - [Tables](#markdown-header-tables)
+    - [Code and Syntax highlighting](#markdown-header-code-and-syntax-highlighting)
+- [Horizontal Rules](#markdown-header-horizontal-rules)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 Bitbucket Supported Markdown for READMEs, comments, and Wiki
 ====================
 

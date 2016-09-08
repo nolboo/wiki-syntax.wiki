@@ -1,3 +1,31 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Introduction](#markdown-header-introduction)
+- [Acknowledgements](#markdown-header-acknowledgements)
+- [Markdown Syntax Documentation](#markdown-header-markdown-syntax-documentation)
+    - [Overview](#markdown-header-overview)
+        - [Philosophy](#markdown-header-philosophy)
+    - [Inline HTML](#markdown-header-inline-html)
+    - [Automatic Escaping for Special Characters](#markdown-header-automatic-escaping-for-special-characters)
+- [BLOCK ELEMENTS](#markdown-header-block-elements)
+    - [PARAGRAPHS AND LINE BREAKS](#markdown-header-paragraphs-and-line-breaks)
+    - [BlockQuote](#markdown-header-blockquote)
+    - [LISTS](#markdown-header-lists)
+    - [CODE BLOCKS](#markdown-header-code-blocks)
+    - [HORIZONTAL RULES](#markdown-header-horizontal-rules)
+- [SPAN ELEMENTS](#markdown-header-span-elements)
+    - [LINKS](#markdown-header-links)
+    - [EMPHASIS](#markdown-header-emphasis)
+    - [CODE](#markdown-header-code)
+    - [IMAGES](#markdown-header-images)
+- [MISCELLANEOUS](#markdown-header-miscellaneous)
+    - [AUTOMATIC LINKS](#markdown-header-automatic-links)
+    - [BACKSLASH ESCAPES](#markdown-header-backslash-escapes)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 원문 : [Daring Fireball: Markdown](https://daringfireball.net/projects/markdown/syntax)
 

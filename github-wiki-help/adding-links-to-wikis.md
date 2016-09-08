@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Adding links to wikis - User Documentation](#markdown-header-adding-links-to-wikis-user-documentation)
+        - [Using regular markup syntax to make links](#markdown-header-using-regular-markup-syntax-to-make-links)
+        - [Using a wiki markup syntax to make links](#markdown-header-using-a-wiki-markup-syntax-to-make-links)
+        - [Further reading](#markdown-header-further-reading)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 [Source](https://help.github.com/articles/adding-links-to-wikis/ "Permalink to Adding links to wikis - User Documentation")
 

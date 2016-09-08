@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [About GitHub Wikis - User Documentation](#markdown-header-about-github-wikis-user-documentation)
+        - [Further reading](#markdown-header-further-reading)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 [Source](https://help.github.com/articles/about-github-wikis/ "Permalink to About GitHub Wikis - User Documentation")
 

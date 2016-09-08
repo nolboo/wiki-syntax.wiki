@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Adding and editing wiki pages locally](#markdown-header-adding-and-editing-wiki-pages-locally)
+        - [Cloning wikis locally to your computer](#markdown-header-cloning-wikis-locally-to-your-computer)
+            - [Naming wiki files](#markdown-header-naming-wiki-files)
+        - [Creating footers and sidebars locally](#markdown-header-creating-footers-and-sidebars-locally)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 [Source](https://help.github.com/articles/adding-and-editing-wiki-pages-locally/ "Permalink to Adding and editing wiki pages locally")
 

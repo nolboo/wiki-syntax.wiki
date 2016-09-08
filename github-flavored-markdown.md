@@ -1,3 +1,24 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [GitHub Flavored Markdown](#markdown-header-github-flavored-markdown)
+    - [Newlines](#markdown-header-newlines)
+    - [Multiple underscores in words](#markdown-header-multiple-underscores-in-words)
+    - [URL autolinking](#markdown-header-url-autolinking)
+    - [Strikethrough](#markdown-header-strikethrough)
+    - [Fenced code blocks](#markdown-header-fenced-code-blocks)
+    - [Syntax highlighting](#markdown-header-syntax-highlighting)
+    - [Task Lists](#markdown-header-task-lists)
+    - [Quick quoting](#markdown-header-quick-quoting)
+    - [Name and Team @mentions autocomplete](#markdown-header-name-and-team-mentions-autocomplete)
+    - [Emoji autocomplete](#markdown-header-emoji-autocomplete)
+    - [Issue autocompletion](#markdown-header-issue-autocompletion)
+    - [Zen Mode (fullscreen) writing](#markdown-header-zen-mode-fullscreen-writing)
+    - [References](#markdown-header-references)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 번역할 당시에는 딱 한 페이지만 있었는데 지금은 아래와 같이 가이드와 여러 페이지로 나누어서 설명해 놓았다. 이 글은 예전 페이지의 번역이다.
 

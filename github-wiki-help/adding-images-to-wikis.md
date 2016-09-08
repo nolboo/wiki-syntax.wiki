@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Adding images to wikis - User Documentation](#markdown-header-adding-images-to-wikis-user-documentation)
+        - [Linking to images in a repository](#markdown-header-linking-to-images-in-a-repository)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 [Source](https://help.github.com/articles/adding-images-to-wikis/ "Permalink to Adding images to wikis - User Documentation")
 
