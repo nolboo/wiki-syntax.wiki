@@ -23,7 +23,7 @@
 * [[github-help-wiki-category]] from [GitHub Help Wiki Category](https://help.github.com/categories/wiki/)
 * 아래 링크가 아무데서 안먹는 이유는?
 * [MultiMarkdown](mmd/Home)
-* [MultiMarkdown](mmd/MultiMarkdown-Syntax-Guide)
+* [MultiMarkdown Gallery](MultiMarkdown-Gallery/README)
 
 비트버킷은 파일 이름이 case-sensitive하다. 대문자가 하나 들어간 파일명을 소문자로 고쳐서 푸시했는데 새로 업데이트할 수 없다. 서버에서 소문자 파일을 새로운 내용으로 만들어도 파일명을 바꿀 수 없었다. 저장소를 통째로 지우고 새로 시작해야 한다.
 
